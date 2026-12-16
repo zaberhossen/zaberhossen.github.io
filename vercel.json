@@ -1,9 +1,30 @@
 {
   "redirects": [
-    { "source": "/tidy", "destination": "/tidy/" }
+    {
+      "source": "/tidy",
+      "destination": "/tidy/"
+    },
+    {
+      "source": "/chitro",
+      "destination": "/chitro/"
+    }
   ],
   "rewrites": [
-    { "source": "/tidy/", "destination": "https://zaberhossen.github.io/Tidy/index.html" },
-    { "source": "/tidy/:path(.*)", "destination": "https://zaberhossen.github.io/Tidy/:path" }
+    {
+      "source": "/tidy/",
+      "destination": "https://zaberhossen.github.io/Tidy/index.html"
+    },
+    {
+      "source": "/tidy/:path(.*)",
+      "destination": "https://zaberhossen.github.io/Tidy/:path"
+    },
+    {
+      "source": "/chitro/",
+      "destination": "https://zaberhossen.github.io/Chitro/index.html"
+    },
+    {
+      "source": "/chitro/:path(.*)",
+      "destination": "https://zaberhossen.github.io/Chitro/:path"
+    }
   ]
 }
